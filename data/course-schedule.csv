@@ -1,0 +1,98 @@
+courseCode,subject,lecturer,students,Day, timeSlot,hall,type
+STA2102,Statistical Quality Control,Dr. Ruwan Punchimanage,40,Monday,10:00-11:00,SCLT2,lecture
+STA2102,Statistical Quality Control,Dr. Ruwan Punchimanage,40,Wednesday,12:00-13:00,SCLT1,lecture
+STA3093,Non-Parametric & Categorical Data Analysis,Dr. Malima Athapattu,40,Monday,10:00-11:00,SCLT1,lecture
+STA3093,Non-Parametric & Categorical Data Analysis,Dr. Malima Athapattu,40,Thursday,11:00-12:00,SCLT2,lecture
+STA3093,Non-Parametric & Categorical Data Analysis,Dr. Malima Athapattu,40,Tuesday,12:00-13:00,SCLT2,lecture
+CSC4122/DSC4192,Internet of Things,Mr. Prabhath Gunathilaka,40,Monday,10:00-11:00,DS Lab,lecture
+CSC4122/DSC4192,Internet of Things,Mr. Prabhath Gunathilaka,40,Monday,11:00-12:00,DS Lab,lecture
+CSC4122/DSC4192,Internet of Things,Mr. Prabhath Gunathilaka,40,Monday,12:00-13:00,DS Lab,lecture
+STA1023,Introduction to Probability Theory,Dr. Hemalika Abesundara / Dr. Malima Athapattu,25,Monday,11:00-12:00,SCA,lecture
+STA1023,Introduction to Probability Theory,Dr. Hemalika Abesundara / Dr. Malima Athapattu,25,Monday,12:00-13:00,SCA,lecture
+STA1023,Introduction to Probability Theory,Dr. Hemalika Abesundara / Dr. Malima Athapattu,25,Friday,08:00-09:00,SCA,lecture
+CSC2112,Introduction to Computer Networks,Dr. Erunika Dayarathna / Ms. Keerthiha Krishnapillai,55,Monday,12:00-13:00,SCLT1,lecture
+CSC2112,Introduction to Computer Networks,Dr. Erunika Dayarathna / Ms. Keerthiha Krishnapillai,55,Wednesday,17:00-18:00,SCLT1,lecture
+CSC3033,Operating Systems Concepts,Dr. Ruwanthini Siyambalapitiya,60,Monday,08:00-09:00,SCLT2,lecture
+CSC3033,Operating Systems Concepts,Dr. Ruwanthini Siyambalapitiya,60,Wednesday,08:00-09:00,SCLT2,lecture
+CSC3033,Operating Systems Concepts,Dr. Ruwanthini Siyambalapitiya,60,Friday,08:00-09:00,SCLT1,lecture
+STA2033,Theory of Statistics,Dr. Lakshika Nawarathna,50,Monday,09:00-10:00,SCA,lecture
+STA2033,Theory of Statistics,Dr. Lakshika Nawarathna,50,Wednesday,09:00-10:00,SCA,lecture
+STA2033,Theory of Statistics,Dr. Lakshika Nawarathna,50,Wednesday,10:00-11:00,SCA,lecture
+STA3033,Design and Analysis of Experiments,Dr. Jagath Senarathna,50,Monday,09:00-10:00,SCLT2,lecture
+STA3033,Design and Analysis of Experiments,Dr. Jagath Senarathna,50,Friday,15:00-16:00,SCLT1,lecture
+STA3033,Design and Analysis of Experiments,Dr. Jagath Senarathna,50,Thursday,12:00-13:00,SCLT2,lecture
+CSC3321,Computing for Science Programming Lab II,Dr. Ruwanthini Siyambalapitiya / Ms. Keerthiha Krishnapillai,50,Monday,09:00-10:00,Lab1,lecture
+CSC3321,Computing for Science Programming Lab II,Dr. Ruwanthini Siyambalapitiya / Ms. Keerthiha Krishnapillai,50,Monday,10:00-11:00,Lab1,lecture
+CSC3321,Computing for Science Programming Lab II,Dr. Ruwanthini Siyambalapitiya / Ms. Keerthiha Krishnapillai,50,Monday,11:00-12:00,Lab1,lecture
+ENS3033/STA3213,Statistics for Scientists,Dr. Mahasen Dehideniya,35,Monday,13:00-14:00,SCLT2,lecture
+ENS3033/STA3213,Statistics for Scientists,Dr. Mahasen Dehideniya,35,Tuesday,10:00-11:00,SCLT1,lecture
+ENS3033/STA3213,Statistics for Scientists,Dr. Mahasen Dehideniya,35,Friday,14:00-15:00,SCLT2,lecture
+DSC3163,Advanced Database Management Systems,Dr. Hakim Usoof,35,Monday,13:00-14:00,DSLab,lecture
+DSC3163,Advanced Database Management Systems,Dr. Hakim Usoof,35,Monday,14:00-15:00,DSLab,lecture
+DSC3163,Advanced Database Management Systems,Dr. Hakim Usoof,35,Tuesday,13:00-14:00,DSLab,lecture
+CSC3073,Computer Graphics,Prof. Saluka Kodithuwakku,35,Monday,14:00-15:00,SCLT2,lecture
+CSC3073,Computer Graphics,Prof. Saluka Kodithuwakku,35,Monday,15:00-16:00,SCLT2,lecture
+CSC3073,Computer Graphics,Prof. Saluka Kodithuwakku,35,Thursday,10:00-11:00,SCTR,lecture
+CSC2032,Database Management Systems,Prof. Amalka Pinidiyarachchi,35,Monday,15:00-16:00,SCA,lecture
+CSC2032,Database Management Systems,Prof. Amalka Pinidiyarachchi,35,Monday,16:00-17:00,SCA,lecture
+CSC3173,Artificial Intelligence,Dr. Ruwan Nawarathna,45,Monday,16:00-17:00,SCLT1,lecture
+CSC3173,Artificial Intelligence,Dr. Ruwan Nawarathna,45,Friday,09:00-10:00,SCLT1,lecture
+CSC3173,Artificial Intelligence,Dr. Ruwan Nawarathna,45,Friday,10:00-11:00,SCLT1,lecture
+STA3072/DSC3042,Time Series Analysis,Dr. Ruwan Punchimanage,40,Monday,17:00-18:00,SCLT2,lecture
+STA3072/DSC3042,Time Series Analysis,Dr. Ruwan Punchimanage,40,Wednesday,09:00-10:00,SCLT1,lecture
+CSC1023,Object-oriented Programming,Dr. Ruwan Nawarathna / Dr. Ruwanthini Siyambalapitiya,40,Tuesday,08:00-09:00,SCA,lecture
+CSC1023,Object-oriented Programming,Dr. Ruwan Nawarathna / Dr. Ruwanthini Siyambalapitiya,40,Monday,12:00-13:00,SCA,lecture
+CSC1023,Object-oriented Programming,Dr. Ruwan Nawarathna / Dr. Ruwanthini Siyambalapitiya,40,Friday,11:00-12:00,SCA,lecture
+STA4073,Linear Models,Prof. Pushpakanthi Wijekoon,40,Tuesday,08:00-09:00,SCLT1,lecture
+STA4073,Linear Models,Prof. Pushpakanthi Wijekoon,40,Tuesday,09:00-10:00,SCLT1,lecture
+STA4073,Linear Models,Prof. Pushpakanthi Wijekoon,40,Thursday,08:00-09:00,SCLT1,lecture
+CSC2041,Programming using DBMS,Prof. Amalka Pinidiyarachchi,25,Tuesday,09:00-10:00,Lab1,lecture
+CSC2041,Programming using DBMS,Prof. Amalka Pinidiyarachchi,25,Tuesday,10:00-11:00,Lab1,lecture
+CSC2041,Programming using DBMS,Prof. Amalka Pinidiyarachchi,25,Tuesday,11:00-12:00,Lab1,lecture
+CSC2041,Programming using DBMS,Prof. Amalka Pinidiyarachchi,25,Thursday,09:00-10:00,Lab1,lecture
+CSC2041,Programming using DBMS,Prof. Amalka Pinidiyarachchi,25,Thursday,10:00-11:00,Lab1,lecture
+CSC2041,Programming using DBMS,Prof. Amalka Pinidiyarachchi,25,Thursday,11:00-12:00,Lab1,lecture
+CSC3081,Computer Graphics Programming,Dr. Ruwan Nawarathna,25,Tuesday,09:00-10:00,Lab2,lecture
+CSC3081,Computer Graphics Programming,Dr. Ruwan Nawarathna,25,Tuesday,10:00-11:00,Lab2,lecture
+CSC3081,Computer Graphics Programming,Dr. Ruwan Nawarathna,25,Tuesday,11:00-12:00,Lab2,lecture
+CSC4043,Parallel Processing,Dr. Hakim Usoof,40,Tuesday,09:00-10:00,SCLT2,lecture
+CSC4043,Parallel Processing,Dr. Hakim Usoof,40,Tuesday,10:00-11:00,SCLT2,lecture
+CSC4043,Parallel Processing,Dr. Hakim Usoof,40,Wednesday,11:00-12:00,Lab2,lecture
+CSC4043,Parallel Processing,Dr. Hakim Usoof,40,Wednesday,12:00-13:00,Lab2,lecture
+STA4212,Spatial Statistics,Dr. Ruwan Punchimanage,25,Tuesday,10:00-11:00,SCRT,lecture
+STA4212,Spatial Statistics,Dr. Ruwan Punchimanage,25,Tuesday,11:00-12:00,SCRT,lecture
+STA4212,Spatial Statistics,Dr. Ruwan Punchimanage,25,Wednesday,08:00-09:00,SCTR,lecture
+STA4023/DSC4023,Statistical Data Mining,Prof. Roshan Darshana Yapa,40,Tuesday,12:00-13:00,SCLT1,lecture
+STA4023/DSC4023,Statistical Data Mining,Prof. Roshan Darshana Yapa,40,Tuesday,13:00-14:00,SCLT1,lecture
+STA4023/DSC4023,Statistical Data Mining,Prof. Roshan Darshana Yapa,40,Friday,09:00-10:00,SCLT2,lecture
+STA4023/DSC4023,Statistical Data Mining,Prof. Roshan Darshana Yapa,40,Friday,09:00-10:00,Lab1,lecture
+STA4023/DSC4023,Statistical Data Mining,Prof. Roshan Darshana Yapa,40,Friday,10:00-11:00,SCLT2,lecture
+STA4023/DSC4023,Statistical Data Mining,Prof. Roshan Darshana Yapa,40,Friday,10:00-11:00,Lab1,lecture
+CSC1051,Programming Laboratory II,Dr. Ruwanthini Siyambalapitiya / Mr. Isuru Madugalla,35,Tuesday,13:00-14:00,Lab1,lecture
+CSC1051,Programming Laboratory II,Dr. Ruwanthini Siyambalapitiya / Mr. Isuru Madugalla,35,Tuesday,14:00-15:00,Lab1,lecture
+CSC1051,Programming Laboratory II,Dr. Ruwanthini Siyambalapitiya / Mr. Isuru Madugalla,35,Tuesday,15:00-16:00,Lab1,lecture
+CSC1051,Programming Laboratory II,Dr. Ruwanthini Siyambalapitiya / Mr. Isuru Madugalla,35,Friday,13:00-14:00,Lab1,lecture
+CSC1051,Programming Laboratory II,Dr. Ruwanthini Siyambalapitiya / Mr. Isuru Madugalla,35,Friday,14:00-15:00,Lab1,lecture
+CSC1051,Programming Laboratory II,Dr. Ruwanthini Siyambalapitiya / Mr. Isuru Madugalla,35,Friday,15:00-16:00,Lab1,lecture
+CSC4162,Special Topics in Computer Science (Online),NH,25,Wednesday,09:00-10:00,Online,lecture
+CSC4162,Special Topics in Computer Science (Online),NH,25,Wednesday,10:00-11:00,Online,lecture
+CSC4162,Special Topics in Computer Science (Online),NH,25,Thursday,09:00-10:00,Online,lecture
+CSC4162,Special Topics in Computer Science (Online),NH,25,Thursday,10:00-11:00,Online,lecture
+STA4063/DSC4043,Bayesian Statistics,Dr. Lakshika Nawarathna,25,Thursday,10:00-11:00,SCLT1,lecture
+STA4063/DSC4043,Bayesian Statistics,Dr. Lakshika Nawarathna,25,Thursday,11:00-12:00,SCLT1,lecture
+STA4063/DSC4043,Bayesian Statistics,Dr. Lakshika Nawarathna,25,Wednesday,11:00-12:00,SCLT2,lecture
+STA4063/DSC4043,Bayesian Statistics,Dr. Lakshika Nawarathna,25,Wednesday,12:00-13:00,SCLT2,lecture
+CSC3182,Advanced Computer Networks,Dr. Erunika Dayarathna,15,Wednesday,14:00-15:00,SCLT2,lecture
+CSC3182,Advanced Computer Networks,Dr. Erunika Dayarathna,15,Wednesday,15:00-16:00,SCLT2,lecture
+STA3141/DSC3101,Advanced Statistical Applications,Dr. Malima Athapattu,15,Wednesday,14:00-15:00,Lab1,lecture
+STA3141/DSC3101,Advanced Statistical Applications,Dr. Malima Athapattu,15,Wednesday,14:00-15:00,Lab2,lecture
+STA3141/DSC3101,Advanced Statistical Applications,Dr. Malima Athapattu,15,Wednesday,15:00-16:00,Lab1,lecture
+STA3141/DSC3101,Advanced Statistical Applications,Dr. Malima Athapattu,15,Wednesday,15:00-16:00,Lab2,lecture
+STA1041,Statistics Applications II,Dr. Hemalika Abesundara,30,Thursday,13:00-14:00,Lab1,lecture
+STA1041,Statistics Applications II,Dr. Hemalika Abesundara,30,Thursday,14:00-15:00,Lab1,lecture
+STA1041,Statistics Applications II,Dr. Hemalika Abesundara,30,Thursday,15:00-16:00,Lab1,lecture
+STA1041,Statistics Applications II,Dr. Hemalika Abesundara,30,Thursday,16:00-17:00,Lab1,lecture
+STA4012,Actuarial Statistics,Dr. Sachith Abesundara,40,Wednesday,09:00-10:00,SCLT2,lecture
+STA4012,Actuarial Statistics,Dr. Sachith Abesundara,40,Wednesday,10:00-11:00,SCLT2,lecture
+STA3312,Computing for Science II ,Prof. Saluka Kodithuwakku,45,Thursday,08:00-09:00,SCLT2,lecture
+STA3312,Computing for Science II ,Prof. Saluka Kodithuwakku,45,Thursday,09:00-10:00,SCLT2,lecture
